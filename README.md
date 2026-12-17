@@ -6,6 +6,13 @@ Aitheria is a calm, responsive introductory machine learning study coach demo. I
 
 **Topic → Check-in → Lesson → Video → Visualizer → Quiz → Results**
 
+
+## Opening on Laptop & Phone
+- **On a Phone & Laptop (Anywhere):**
+ https://divyanshi25-zenithcode.github.io/-Aitheria--A-clearer-path-to-understanding./
+
+
+
 ## Highlights
 
 - **Coordinated Pastel Theme System (Light & Dark Mode)**
