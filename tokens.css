@@ -1,0 +1,150 @@
+:root {
+  /* Typography */
+  --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --font-display: "Instrument Serif", Georgia, serif;
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+
+  /* Radii & Shadows */
+  --radius-sm: 10px;
+  --radius-md: 16px;
+  --radius-lg: 24px;
+  --radius-pill: 999px;
+
+  /* Light Mode Soft Pastel Palette */
+  --bg-page: #faf8f5;
+  --bg-surface: rgba(255, 255, 255, 0.88);
+  --bg-surface-solid: #ffffff;
+  --bg-subtle: #f3f0ea;
+  --bg-hover: #ebe6dd;
+
+  --text-primary: #1f2421;
+  --text-secondary: #4a524d;
+  --text-muted: #69726c;
+
+  --border-subtle: rgba(31, 36, 33, 0.1);
+  --border-strong: rgba(31, 36, 33, 0.22);
+  --shadow-soft: 0 10px 30px rgba(31, 36, 33, 0.05), 0 2px 8px rgba(31, 36, 33, 0.03);
+  --shadow-card: 0 16px 40px rgba(31, 36, 33, 0.06);
+
+  /* Brand Accent */
+  --brand-accent: #52796f;
+  --brand-accent-soft: #e6f0ec;
+  --brand-accent-text: #27443d;
+
+  /* Coordinated Section Accents (Light Mode) */
+  /* Lavender -> Text Lesson */
+  --accent-lesson-bg: #f3effc;
+  --accent-lesson-border: #cfc1f2;
+  --accent-lesson-strong: #6449a6;
+  --accent-lesson-pill: #e6ddfa;
+
+  /* Soft Blue -> Video */
+  --accent-video-bg: #eef5fc;
+  --accent-video-border: #b8d3f2;
+  --accent-video-strong: #2d629c;
+  --accent-video-pill: #dcebfa;
+
+  /* Mint -> Visualizer */
+  --accent-viz-bg: #ecf8f4;
+  --accent-viz-border: #a9decb;
+  --accent-viz-strong: #236e56;
+  --accent-viz-pill: #d6f2e7;
+
+  /* Peach / Soft Coral -> Quiz */
+  --accent-quiz-bg: #fdf1ed;
+  --accent-quiz-border: #f3c4b6;
+  --accent-quiz-strong: #a84d35;
+  --accent-quiz-pill: #fae0d8;
+
+  /* Pastel Green -> Results & Study Tips */
+  --accent-results-bg: #eff8ed;
+  --accent-results-border: #b7deb0;
+  --accent-results-strong: #326b2a;
+  --accent-results-pill: #dcf0d8;
+
+  /* Neutral / Check-in */
+  --accent-checkin-bg: #f5f3fa;
+  --accent-checkin-border: #d5cde8;
+  --accent-checkin-strong: #54467c;
+
+  /* Status Colors */
+  --status-success-bg: #e7f6ea;
+  --status-success-border: #9bd3a7;
+  --status-success-text: #1f5c2e;
+  --status-warn-bg: #fef4e6;
+  --status-warn-border: #ecc182;
+  --status-warn-text: #7a4c0e;
+  --status-error-bg: #fdecec;
+  --status-error-border: #e8a7a7;
+  --status-error-text: #852626;
+
+  /* Botanical Light Mode Artwork */
+  --botanical-stroke: rgba(24, 30, 26, 0.14);
+  --botanical-contour: rgba(24, 30, 26, 0.08);
+  --botanical-leaf: rgba(114, 152, 122, 0.14);
+
+  --focus-ring: #2d629c;
+}
+
+html[data-theme="dark"] {
+  --bg-page: #0e121a;
+  --bg-surface: rgba(23, 28, 39, 0.88);
+  --bg-surface-solid: #171c27;
+  --bg-subtle: #1e2533;
+  --bg-hover: #262f40;
+
+  --text-primary: #f1f4f8;
+  --text-secondary: #c5cdd9;
+  --text-muted: #98a2b3;
+
+  --border-subtle: rgba(226, 232, 240, 0.11);
+  --border-strong: rgba(226, 232, 240, 0.24);
+  --shadow-soft: 0 12px 32px rgba(0, 0, 0, 0.36);
+  --shadow-card: 0 18px 46px rgba(0, 0, 0, 0.45);
+
+  --brand-accent: #8ecbb6;
+  --brand-accent-soft: rgba(142, 203, 182, 0.14);
+  --brand-accent-text: #b7e5d5;
+
+  /* Coordinated Section Accents (Dark Mode - soft pastels retained on dark cards) */
+  --accent-lesson-bg: rgba(183, 162, 240, 0.11);
+  --accent-lesson-border: rgba(196, 178, 245, 0.32);
+  --accent-lesson-strong: #d5c6fa;
+  --accent-lesson-pill: rgba(183, 162, 240, 0.2);
+
+  --accent-video-bg: rgba(147, 194, 245, 0.11);
+  --accent-video-border: rgba(162, 204, 248, 0.32);
+  --accent-video-strong: #b6d8fc;
+  --accent-video-pill: rgba(147, 194, 245, 0.2);
+
+  --accent-viz-bg: rgba(134, 219, 191, 0.11);
+  --accent-viz-border: rgba(151, 227, 202, 0.32);
+  --accent-viz-strong: #a7ebd4;
+  --accent-viz-pill: rgba(134, 219, 191, 0.2);
+
+  --accent-quiz-bg: rgba(244, 174, 152, 0.11);
+  --accent-quiz-border: rgba(247, 189, 170, 0.32);
+  --accent-quiz-strong: #f9c6b6;
+  --accent-quiz-pill: rgba(244, 174, 152, 0.2);
+
+  --accent-results-bg: rgba(159, 219, 149, 0.11);
+  --accent-results-border: rgba(173, 226, 164, 0.32);
+  --accent-results-strong: #beeab6;
+  --accent-results-pill: rgba(159, 219, 149, 0.2);
+
+  --accent-checkin-bg: rgba(180, 170, 224, 0.11);
+  --accent-checkin-border: rgba(196, 188, 235, 0.3);
+  --accent-checkin-strong: #d4cdf3;
+
+  --status-success-bg: rgba(124, 207, 144, 0.15);
+  --status-success-border: rgba(142, 217, 160, 0.4);
+  --status-success-text: #b7efc4;
+  --status-warn-bg: rgba(242, 196, 120, 0.15);
+  --status-warn-border: rgba(242, 196, 120, 0.4);
+  --status-warn-text: #fae0b0;
+  --status-error-bg: rgba(240, 138, 138, 0.15);
+  --status-error-border: rgba(240, 138, 138, 0.4);
+  --status-error-text: #f9c3c3;
+
+  --focus-ring: #93c2f5;
+}

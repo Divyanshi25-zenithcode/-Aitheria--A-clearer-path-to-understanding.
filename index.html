@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aitheria — A clearer path to understanding</title>
+  <meta name="description" content="Aitheria is an introductory machine learning study coach with tailored lessons, videos, interactive visualizers, and supportive quizzes." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./tokens.css" />
+  <link rel="stylesheet" href="./base.css" />
+  <link rel="stylesheet" href="./components.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- Decorative ambient background layer (non-interactive, aria-hidden) -->
+  <div id="ambient-bg" class="ambient-bg" aria-hidden="true">
+    <!-- Light mode: thin black-line earth & greenery botanical artwork -->
+    <div id="light-botanical-bg" class="light-botanical-bg">
+      <svg class="botanical-svg botanical-layer-slow" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <!-- Soft earth contour hills -->
+        <path class="contour-line" d="M-40 760 C 260 660, 520 820, 860 710 C 1140 620, 1320 730, 1500 660" />
+        <path class="contour-line contour-muted" d="M-40 810 C 310 715, 600 865, 920 760 C 1180 675, 1340 780, 1500 725" />
+        <path class="contour-line contour-muted" d="M-20 180 C 240 120, 440 210, 740 145 C 1060 78, 1260 170, 1500 110" />
+        <!-- Left botanical stem & leaves -->
+        <g class="botanical-sway-a">
+          <path class="ink-line" d="M88 910 C 92 740, 132 590, 118 410 C 110 310, 145 220, 175 155" />
+          <path class="leaf-fill" d="M118 520 C 70 495, 48 450, 72 418 C 102 440, 118 482, 118 520 Z" />
+          <path class="ink-line" d="M118 520 C 70 495, 48 450, 72 418 C 102 440, 118 482, 118 520 Z" />
+          <path class="leaf-fill" d="M124 415 C 175 390, 206 346, 182 315 C 148 336, 128 375, 124 415 Z" />
+          <path class="ink-line" d="M124 415 C 175 390, 206 346, 182 315 C 148 336, 128 375, 124 415 Z" />
+          <path class="leaf-fill" d="M132 292 C 88 268, 72 224, 96 198 C 125 220, 135 256, 132 292 Z" />
+          <path class="ink-line" d="M132 292 C 88 268, 72 224, 96 198 C 125 220, 135 256, 132 292 Z" />
+          <path class="ink-line" d="M175 155 C 194 128, 222 118, 240 124" />
+        </g>
+        <!-- Right botanical branch & seed pods -->
+        <g class="botanical-sway-b">
+          <path class="ink-line" d="M1345 920 C 1330 760, 1285 620, 1315 440 C 1332 335, 1295 230, 1245 140" />
+          <path class="leaf-fill" d="M1302 585 C 1248 565, 1218 522, 1242 490 C 1278 510, 1298 548, 1302 585 Z" />
+          <path class="ink-line" d="M1302 585 C 1248 565, 1218 522, 1242 490 C 1278 510, 1298 548, 1302 585 Z" />
+          <path class="leaf-fill" d="M1312 465 C 1365 445, 1396 402, 1372 372 C 1338 390, 1318 428, 1312 465 Z" />
+          <path class="ink-line" d="M1312 465 C 1365 445, 1396 402, 1372 372 C 1338 390, 1318 428, 1312 465 Z" />
+          <path class="leaf-fill" d="M1284 318 C 1236 292, 1212 252, 1235 224 C 1268 244, 1282 280, 1284 318 Z" />
+          <path class="ink-line" d="M1284 318 C 1236 292, 1212 252, 1235 224 C 1268 244, 1282 280, 1284 318 Z" />
+          <circle class="ink-line" cx="1245" cy="140" r="6" />
+          <circle class="ink-line" cx="1214" cy="166" r="4" />
+        </g>
+        <!-- Minimal floating earth rings -->
+        <circle class="contour-line contour-muted" cx="250" cy="700" r="56" />
+        <circle class="contour-line contour-muted" cx="1180" cy="210" r="42" />
+      </svg>
+    </div>
+
+    <!-- Dark mode: gentle sparse space look with visible falling stars -->
+    <canvas id="dark-stars-canvas" class="dark-stars-canvas"></canvas>
+  </div>
+
+  <div class="app-shell">
+    <header id="app-header" class="app-header"></header>
+    <div id="progress-region" class="progress-region"></div>
+
+    <main id="main-content" class="main-content" tabindex="-1">
+      <div id="app-view" class="app-view"></div>
+    </main>
+
+    <footer class="app-footer">
+      <div class="footer-inner">
+        <p class="footer-brand">
+          <strong>Aitheria</strong> · <span>A clearer path to understanding.</span>
+        </p>
+        <p class="footer-note">
+          Introductory Machine Learning Demo · Reviewed sample lessons &amp; rule-based personalization (no external AI API or server storage active).
+        </p>
+      </div>
+    </footer>
+  </div>
+
+  <script type="module" src="./main.js"></script>
+</body>
+</html>
