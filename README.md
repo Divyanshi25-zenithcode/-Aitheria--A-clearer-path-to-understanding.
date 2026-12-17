@@ -1,1 +1,1 @@
-# -Aitheria--A-clearer-path-to-understanding.
+# -Aitheria - A clearer path to understanding.
