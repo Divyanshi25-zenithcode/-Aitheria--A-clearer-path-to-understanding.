@@ -67,22 +67,4 @@ aitheria/
 
 All HTML, CSS, and ES module JavaScript files live in the repository root with relative `./` paths, so uploading the files directly or pushing the repository works cleanly on any GitHub Pages subpath (such as `https://<username>.github.io/<repo>/`). Include `.nojekyll` so GitHub Pages skips Jekyll processing.
 
-## Running Locally
 
-Because Aitheria uses native ES modules (`<script type="module">`), serve the directory over HTTP rather than opening `index.html` via `file://`.
-
-### Option 1: Built-in PowerShell server (Windows, zero dependencies)
-
-```powershell
-powershell -ExecutionPolicy Bypass -File .\serve.ps1 -Port 8080
-```
-
-Then open **http://localhost:8080/** in your browser.
-
-### Option 2: Any static server (Node / Python)
-
-```bash
-npx serve . -l 8080
-# or
-python -m http.server 8080
-```
